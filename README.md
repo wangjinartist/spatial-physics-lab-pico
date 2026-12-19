@@ -1,12 +1,16 @@
 # 空间物理实验室 · Spatial Physics Lab
 
+**[下载 PICO Space Pro 安装包（APK，296 MB）](https://github.com/wangjinartist/spatial-physics-lab-pico/releases/download/v1.0.0-pico/SpatialLab-PICO-China-1.0-arm64.apk)**
+
 作者：王瑨Artist
 
 在空间里动手玩物理：把哥布林放到失重环境里，试试磁铁和太阳风，开飞机穿过云层，再到冰球馆比较不同表面的摩擦。你可以跟随语音引导，也可以自由探索。
 
 ## 安装
 
-面向 PICO Space Pro。到 [Releases](../../releases) 下载 `SpatialLab-PICO-China-1.0-arm64.apk`，通过支持 APK 安装的 PICO 开发工具安装到头显。安装包已签名，不需要另下载 OBB。此仓库提供安装包和说明，不包含 Unreal Engine 源工程。
+点击上方链接直接下载 APK，再用支持 APK 安装的 PICO 开发工具安装到头显。安装包已签名，无需另下载 OBB。[查看版本说明和文件校验值](https://github.com/wangjinartist/spatial-physics-lab-pico/releases/tag/v1.0.0-pico)。
+
+此仓库提供安装包和说明，不包含 Unreal Engine 源工程。
 
 ## 音乐署名
 
